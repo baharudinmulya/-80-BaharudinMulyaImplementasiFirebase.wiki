@@ -46,10 +46,10 @@ This game will be made using the Unity2D game engine. Physics in the game will a
 | Programming language | C#      |
 
 # 3 Technical Feature
-## 3.1Tap collection
-## 3.2Passive/auto collection
-## 3.3Resource unlocking & upgrade
-## 3.4Achievement
+## Tap collection
+## Passive/auto collection
+## Resource unlocking & upgrade
+## Achievement
 
 
 # 4 Technical Design
@@ -73,8 +73,8 @@ This game will be made using the Unity2D game engine. Physics in the game will a
 | Package Name  | com.baharudinmulya80.incrementgame | app package that appears on device's Android folder |
 | Mobile App ID | 1:1017307812417:android:6bd17e8d4fffa228f76cc0 |                                   |
 
-# 6. Reusable Codes
+# Reusable Codes
 
 
-# 7. Other Notes
+# Other Notes
 
