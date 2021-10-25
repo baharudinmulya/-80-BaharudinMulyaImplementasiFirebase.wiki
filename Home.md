@@ -54,9 +54,9 @@ This game will be made using the Unity2D game engine. Physics in the game will a
 
 # 4 Technical Design
 ## 4.2 Class Diagram
-![](https://drive.google.com/uc?export=view&id=1LS-CUaI7uEVfwNJ2Lsd3E6uo0TEnD4jO)
+![ClassDiagram](https://drive.google.com/uc?export=view&id=1LS-CUaI7uEVfwNJ2Lsd3E6uo0TEnD4jO)
 ## 4.3 Activity Diagram
-![](https://drive.google.com/uc?export=view&id=1KHYAxGSUbkWd88qg3qKJ69WxW2gwUSR6)
+![Activity Diagram](https://drive.google.com/uc?export=view&id=1KHYAxGSUbkWd88qg3qKJ69WxW2gwUSR6)
 
 # 5. Administrative Data
 # Administrative Data
